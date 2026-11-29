@@ -19,3 +19,7 @@ and streams the MP3s listed in it.
 4. Commit and push. The app picks it up on next launch (after Pages redeploys, ~1 minute). No app update needed.
 
 Song ids are the lowercase hymnal codes used in the app, e.g. `a-1`, `c-17`, `g-2`.
+
+## Dummy test files
+`test-*.wav` and the matching `audio.json` entries (a-1, a-2, g-2) are generated tones used to
+test the player. Delete them and replace with real recordings when ready.

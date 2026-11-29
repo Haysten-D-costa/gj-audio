@@ -1,1 +1,24 @@
-{}
+{
+  "a-1": [
+    {
+      "label": "Tune only",
+      "file": "test-tune-1.wav"
+    },
+    {
+      "label": "With music",
+      "file": "test-music-1.wav"
+    }
+  ],
+  "a-2": [
+    {
+      "label": "Tune only",
+      "file": "test-tune-2.wav"
+    }
+  ],
+  "g-2": [
+    {
+      "label": "Tune only",
+      "file": "test-tune-1.wav"
+    }
+  ]
+}
