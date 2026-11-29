@@ -23,3 +23,10 @@ Song ids are the lowercase hymnal codes used in the app, e.g. `a-1`, `c-17`, `g-
 ## Dummy test files
 `test-*.wav` and the matching `audio.json` entries (a-1, a-2, g-2) are generated tones used to
 test the player. Delete them and replace with real recordings when ready.
+
+## Music notes (sheet music)
+Page images listed per song in `notes.json`, in page order (PNG/JPG, white background works best):
+```json
+{ "a-1": ["a-1-p1.png", "a-1-p2.png"] }
+```
+`test-notes-*.png` are generated dummy pages for testing the layout. Replace them with real scores.
