@@ -1,4 +1,7 @@
 {
-  "a-1": ["test-notes-1.png", "test-notes-2.png"],
+  "a-1": [
+    { "label": "Tune only", "pages": ["test-notes-1.png"] },
+    { "label": "With music", "pages": ["test-notes-2.png"] }
+  ],
   "a-2": ["test-notes-1.png"]
 }
