@@ -1,6 +1,6 @@
 {
   "a-1": [
-    { "label": "Tune 1", "pages": ["image/a1-notes-1.png"] },
+    { "label": "Tune 1", "pages": ["image/a1-notes-1.png", "image/a1-notes-2.png"] },
     { "label": "Tune 2", "pages": ["image/a1-notes-2.png"] }
   ],
   "a-2": ["image/a1-notes-1.png"]
