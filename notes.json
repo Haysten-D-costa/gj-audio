@@ -1,7 +1,7 @@
 {
   "a-1": [
-    { "label": "Tune only", "pages": ["test-notes-1.png"] },
-    { "label": "With music", "pages": ["test-notes-2.png"] }
+    { "label": "Tune 1", "pages": ["image/a1-notes-1.png"] },
+    { "label": "Tune 2", "pages": ["image/a1-notes-2.png"] }
   ],
-  "a-2": ["test-notes-1.png"]
+  "a-2": ["image/a1-notes-1.png"]
 }
