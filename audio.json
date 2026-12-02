@@ -1,15 +1,10 @@
 {
   "a-1": [
-    { "label": "Tune 1", "file": "audio/a1-tune-1.wav" },
-    { "label": "Tune 2", "file": "audio/a1-tune-2.wav" }
+    { "label": "Tune 1", "file": "audio/a1-tune1.mp3" },
+    { "label": "Tune 2", "file": "audio/a1-tune2.mp3" }
   ],
   "a-2": [
-    { "label": "Tune 1", "file": "audio/a2-tune-1.wav" }
-  ],
-  "a-3": [
-    { "label": "Tune 1", "file": "audio/a1-tune-1.wav" }
-  ],
-  "g-2": [
-    { "label": "Tune 1", "file": "audio/a1-tune-2.wav" }
+    { "label": "Tune 1", "file": "audio/a2-tune1.mp3" },
+    { "label": "Tune 2", "file": "audio/a2-tune2.mp3" }
   ]
 }
