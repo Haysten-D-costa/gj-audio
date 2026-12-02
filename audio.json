@@ -1,10 +1,37 @@
 {
   "a-1": [
-    { "label": "Tune 1", "file": "audio/a1-tune1.mp3" },
-    { "label": "Tune 2", "file": "audio/a1-tune2.mp3" }
+    { "label": "Tune 1", "file": "audio/a-1-tune1.mp3" },
+    { "label": "Instrumental", "file": "audio/a-1-instrumental.mp3" }
   ],
   "a-2": [
-    { "label": "Tune 1", "file": "audio/a2-tune1.mp3" },
-    { "label": "Tune 2", "file": "audio/a2-tune2.mp3" }
+    { "label": "Tune 1", "file": "audio/a-2-tune1.mp3" },
+    { "label": "Tune 2", "file": "audio/a-2-tune2.mp3" }
+  ],
+  "c-21": [
+    { "label": "Instrumental", "file": "audio/c-21-instrumental.mp3" }
+  ],
+  "c-38": [
+    { "label": "Instrumental", "file": "audio/c-38-instrumental.mp3" }
+  ],
+  "d-15": [
+    { "label": "Instrumental", "file": "audio/d-15-instrumental.mp3" }
+  ],
+  "d-27": [
+    { "label": "Instrumental", "file": "audio/d-27-instrumental.mp3" }
+  ],
+  "d-31": [
+    { "label": "Instrumental", "file": "audio/d-31-instrumental.mp3" }
+  ],
+  "q-5": [
+    { "label": "Instrumental", "file": "audio/q-5-instrumental.mp3" }
+  ],
+  "r-38": [
+    { "label": "Instrumental", "file": "audio/r-38-instrumental.mp3" }
+  ],
+  "r-39": [
+    { "label": "Instrumental", "file": "audio/r-39-instrumental.mp3" }
+  ],
+  "t-23": [
+    { "label": "Instrumental", "file": "audio/t-23-instrumental.mp3" }
   ]
 }
